@@ -41,7 +41,7 @@ function App() {
         <div style={{ marginTop: "25px", padding: "25px", backgroundColor: "white", borderRadius: "10px", width: "350px", textAlign: "center", }}>
           <div>
             <h2>
-            {weather.location.name}, {weather.location.country}
+            {weather.location.name}, {weather.location.region}, {weather.location.country}
           </h2>
 
           <h3>{weather.current.temperature}°C</h3>
